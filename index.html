@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en" id="htmlRoot">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Saw Htoo Thit Hlaing - Software Engineer (Java/PHP) with 6 years of experience in business systems development, based in Saitama, Japan." />
+  <meta property="og:title" content="Saw Htoo Thit Hlaing | Portfolio" />
+  <meta property="og:description" content="Software Engineer (Java/PHP) - 6 years of software development experience" />
+  <meta property="og:type" content="profile" />
+  <title>Saw Htoo Thit Hlaing | Portfolio</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Language Switcher -->
+  <div class="langSwitcher">
+    <button class="langBtn active" id="langEn" data-lang="en">EN</button>
+    <button class="langBtn" id="langJa" data-lang="ja">JA</button>
+  </div>
+  
+  <div class="wrap">
+    <!-- Hero Section -->
+    <section class="hero" role="banner">
+      <div class="left">
+        <div class="avatar" id="avatar" aria-label="Avatar">
+          <span class="avatarInitials">ST</span>
+        </div>
+        <h1 class="name" id="name"></h1>
+        <div class="sub" id="headline"></div>
+
+        <div class="tagrow" id="tags" role="list" aria-label="Profile tags"></div>
+
+        <div class="kv" id="kv" role="list"></div>
+      </div>
+
+      <div class="right">
+        <div class="summary">
+          <h3 data-i18n="summaryTitle"></h3>
+          <p id="summary"></p>
+        </div>
+
+        <div class="tagrow" id="tags2" style="margin-top:14px;" role="list" aria-label="Availability and language"></div>
+        <div class="tagrow" id="tags3" style="margin-top:10px;" role="list" aria-label="Key technologies"></div>
+
+        <!-- Video Section -->
+        <div class="summary" id="videoCard" style="margin-top:14px;">
+          <h3 data-i18n="videoTitle"></h3>
+          <p class="videoDesc" data-i18n="videoDesc"></p>
+
+          <div class="videoWrap">
+            <div class="videoFrame" id="videoEmbed" aria-label="Self introduction video"></div>
+          </div>
+
+          <div class="videoActions">
+            <a class="videoLink" id="videoOpen" target="_blank" rel="noopener" href="#">Open video</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <!-- Left Column -->
+      <div style="display:flex; flex-direction:column; gap:18px;">
+
+        <!-- Awards Section -->
+        <div class="card timeline" id="awardsCard">
+          <h3 data-i18n="awardsTitle"></h3>
+          <div id="awardsContent"></div>
+        </div>
+        
+        <!-- Japan Journey Section -->
+        <div class="card" id="japanJourneyCard">
+          <h3 data-i18n="japanJourneyTitle"></h3>
+          <div id="japanJourneyContent"></div>
+        </div>
+        
+        <!-- Skills Section -->
+        <div class="card">
+          <h3 data-i18n="skillsTitle"></h3>
+          <div class="chips" id="skillChips" role="list" aria-label="Skills"></div>
+        </div>
+
+        <!-- Work History Section -->
+        <div class="card timeline">
+          <h3 data-i18n="workHistoryTitle"></h3>
+          <div id="workTimeline" role="list" aria-label="Work history"></div>
+        </div>
+
+        <!-- Education Section -->
+        <div class="card">
+          <h3 data-i18n="educationTitle"></h3>
+          <ul class="list" id="edu"></ul>
+        </div>
+
+        <!-- Certificates & Training Section -->
+        <div class="card">
+          <h3 data-i18n="certificatesTrainingTitle"></h3>
+          <div class="certList" id="certList" role="list" aria-label="Certificates"></div>
+        </div>
+
+        <!-- Certificates List Section -->
+        <div class="card">
+          <h3 data-i18n="certificatesTitle"></h3>
+          <ul class="list" id="certs"></ul>
+        </div>
+      </div>
+
+      <!-- Right Column -->
+      <div style="display:flex; flex-direction:column; gap:18px;">
+        <!-- Projects Section -->
+        <div class="card">
+          <h3 data-i18n="projectsTitle"></h3>
+
+          <div class="toolbar">
+            <input id="q" class="search" type="search" data-i18n-placeholder="searchPlaceholder" aria-label="Search projects" />
+            <button class="btn" id="reset" type="button" data-i18n="resetBtn" aria-label="Reset search"></button>
+          </div>
+
+          <div class="projGrid" id="projects" role="list" aria-label="Projects"></div>
+        </div>
+
+        <!-- Self-Learning Projects Section -->
+        <div class="card" id="selfProjectsCard">
+          <h3 data-i18n="selfProjectsTitle"></h3>
+          <div class="projGrid" id="selfProjects" role="list" aria-label="Self learning projects"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
+
