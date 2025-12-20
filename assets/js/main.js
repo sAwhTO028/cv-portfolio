@@ -411,7 +411,7 @@
             date: "2019-07-24 ~ 2019-08-05",
             img: "assets/img/certificates/cert_comet11_internship_2019.jpg"
           }],
-          video: { type:"youtube", url:"https://www.youtube.com/embed/_L8yJpGcM4c" },
+          video: { type:"youtube", url:"https://www.youtube.com/embed/SRU36Ut-FkY" },
           self_projects: [{
             title: "Nimon (Self-Learning Mobile App)",
             company: "Personal Project / Self Learning",
@@ -697,7 +697,7 @@
             date: "2019-07-24 ～ 2019-08-05",
             img: "assets/img/certificates/cert_comet11_internship_2019.jpg"
           }],
-          video: { type:"youtube", url:"https://www.youtube.com/embed/_L8yJpGcM4c" },
+          video: { type:"youtube", url:"https://www.youtube.com/embed/SRU36Ut-FkY" },
           self_projects: [{
             title: "Nimon（自己学習モバイルアプリ）",
             company: "個人開発 / Self Learning",
