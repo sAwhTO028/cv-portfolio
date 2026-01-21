@@ -200,7 +200,7 @@
               period: "2019/03 – 2020/10"
             }, {
               company: "CGM Golden Land Co.,Ltd",
-              period: "2021/07 – 2024/03"
+              period: "2020/11 – 2024/03"
             }, {
               company: "Starsoft Co.,Ltd (Current)",
               period: "2024/04 – Present"
@@ -344,7 +344,7 @@
           }, {
             title: "Android & Car Navigation Integration App Development",
             company: "Starsoft Co.,Ltd",
-            period: "2024/10 – 2025/10 (13 months)",
+            period: "2024/10 – 2025/12 (13 months)",
             overview: "■ System Overview\nApplication development project integrating Android apps with car navigation systems.\nControls linkage with car functions and screen transitions,\nsystem designed to provide safe and stable operation.",
             env: ["Windows 10", "Linux", "NavicafeServer"],
             team: ["Team size: 6", "Role: PG", "Phase: Detailed Design to Testing"],
@@ -574,7 +574,7 @@
               period: "2019/03 – 2020/10"
             }, {
               company: "CGMゴールデンランド株式会社",
-              period: "2021/07 – 2024/03"
+              period: "2020/11 – 2024/03"
             }, {
               company: "スターソフト株式会社（現職）",
               period: "2024/04 – 現在"
@@ -643,7 +643,7 @@
           }, {
             title: "Android & カーナビ連携アプリ開発",
             company: "スターソフト株式会社",
-            period: "2024/10 ～ 2025/10  (13ヶ月)",
+            period: "2024/10 ～ 2025/12  (13ヶ月)",
             overview: "■ システム概要\nAndroidアプリと車載カーナビを連携させる\nアプリケーションの開発案件。\n車載機能との連動処理や画面遷移を制御し、\n安全かつ安定した操作を提供することを目的としたシステム。",
             env: ["Windows 10", "Linux", "NavicafeServer"],
             team: ["人員規模：6名", "役割：PG", "担当工程：詳細設計〜テスト"],
