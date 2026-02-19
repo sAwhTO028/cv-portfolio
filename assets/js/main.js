@@ -322,7 +322,7 @@
           }, {
             title: "Exhibition Conference Room Schedule Management System",
             company: "Starsoft Co.,Ltd",
-            period: "2024/04 – 2024/09 (6 months)",
+            period: "2024/06 – 2024/09 (4 months)",
             overview: "■ System Overview\nWeb system for managing conference room schedules at exhibitions.\nCentralizes room availability and reservation information,\nsystem designed to streamline meeting coordination for exhibition operations.",
             env: ["Windows 10", "Oracle19c"],
             team: ["Team size: 12", "Role: PG", "Phase: Detailed Design to Testing"],
@@ -633,7 +633,7 @@
           }, {
             title: "展示会の会議室スケジュール管理システム",
             company: "スターソフト株式会社",
-            period: "2024/04 ～ 2024/09  (6ヶ月)",
+            period: "2024/06 ～ 2024/09  (4ヶ月)",
             overview: "■ システム概要\n展示会向けの会議室スケジュールを管理するWebシステム。\n会議室の利用状況や予約情報を一元管理し、\n展示会運営における会議調整業務の効率化を\n目的としたシステム。",
             env: ["Windows 10", "Oracle19c"],
             team: ["人員規模：12名", "役割：PG", "担当工程：詳細設計〜テスト"],
